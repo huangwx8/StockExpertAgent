@@ -51,10 +51,18 @@ TAVILY_API_KEY=...
 Notes that you should use your own API_KEY. 
 
 ## Usage
+
+### Server
 Run the main script to start the agent cluster:
 ```bash
 export $(grep -v '^#' .env | xargs)
 python start.py
+```
+
+### Running Tests
+To execute the test suite, run the following command:
+```bash
+python -m tests.test_service
 ```
 
 ## Contributing

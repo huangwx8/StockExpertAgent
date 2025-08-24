@@ -1,6 +1,5 @@
 import signal
 from multiprocessing import Process
-from config.api_key import setup_api_keys
 from service.sentiment_service import app as sentiment_app
 from service.tech_service import app as tech_app
 from service.fundamental_service import app as fundamental_app
